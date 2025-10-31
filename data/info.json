@@ -1,0 +1,17 @@
+[
+  {
+    "id": 123,
+    "name": "Jack",
+    "grade": "C-"
+  },
+  {
+    "id": 456,
+    "name": "Drew",
+    "grade": "A-"
+  },
+  {
+    "id": 789,
+    "name": "Rachel",
+    "grade": "A+"
+  }
+]

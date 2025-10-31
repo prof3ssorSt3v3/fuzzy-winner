@@ -1,0 +1,15 @@
+<?xml version="1.0" xmlns:student="https://www.example.com/students" xmlns:courses="https://www.other.com/courses">
+<student:students>
+  <student id="123">
+    <student:name>Art</student:name>
+    <courses:grade>B+</courses:grade>
+  </student>
+  <student id="456">
+    <student:name>Jimmy</student:name>
+    <courses:grade>B-</courses:grade>
+  </student>
+  <student id="789">
+    <name>Xavier</name>
+    <courses:grade>B</courses:grade>
+  </student>
+</student:students>
